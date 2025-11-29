@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of SmartPark ",
+  "description": "A smart parking system using Gemini for camera-based detection and a real-time web interface for booking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
